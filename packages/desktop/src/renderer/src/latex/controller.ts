@@ -28,6 +28,8 @@ export function bindCompletion(root: HTMLElement, read: () => View | null) {
     stack.length = 0
   }
 
+  // A render frame can see a transient selection while the editor replaces
+  // a text node. Validate and move stops only on an explicit user action.
   function sync(view: View) {
     const invalid = stack.findIndex(snippet => !snippet.accepts(view))
     if (invalid !== -1) stack.splice(invalid)
@@ -38,10 +40,9 @@ export function bindCompletion(root: HTMLElement, read: () => View | null) {
     pending = false
     const view = read()
     if (!view || composing) {
-      reset()
+      hide()
       return
     }
-    sync(view)
     const prefix = commandAt(view)
     if (!prefix || !view.math()) {
       hide()
@@ -70,6 +71,7 @@ export function bindCompletion(root: HTMLElement, read: () => View | null) {
       reset()
       return
     }
+    sync(view)
     const edit = expand(item, prefix, view.text)
     const text = view.text.slice(0, edit.start) + edit.insert + view.text.slice(edit.end)
     hide()
@@ -106,7 +108,7 @@ export function bindCompletion(root: HTMLElement, read: () => View | null) {
         refresh()
       }
       const view = read()
-      if (menu.visible && !samePosition(shown, view)) reset()
+      if (menu.visible && !samePosition(shown, view)) hide()
       if (menu.visible && !event.shiftKey) {
         take(event)
         if (key === 'ArrowUp' || key === 'ArrowDown') menu.step(key === 'ArrowUp' ? -1 : 1)
