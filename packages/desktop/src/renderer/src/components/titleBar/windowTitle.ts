@@ -1,4 +1,4 @@
-const APP_NAME = 'MarkText'
+const APP_NAME = import.meta.env.RENDERER_VITE_APP_NAME || 'MarkText'
 
 // Linux/Windows window managers, taskbars and task switchers identify the
 // application from the trailing "- AppName" of the title. macOS already shows

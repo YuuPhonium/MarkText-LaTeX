@@ -91,7 +91,7 @@ registerSandboxIpcHandlers({
   }
 })
 
-electronApp.setAppUserModelId('com.electron.marktext')
+electronApp.setAppUserModelId(app.getName() === 'MarkText LaTeX' ? 'com.electron.marktext.latex' : 'com.electron.marktext')
 
 app.on('browser-window-created', (_, window) => {
   optimizer.watchWindowShortcuts(window)

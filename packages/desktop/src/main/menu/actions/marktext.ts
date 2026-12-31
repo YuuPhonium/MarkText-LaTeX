@@ -1,5 +1,5 @@
 import { autoUpdater } from 'electron-updater'
-import { BrowserWindow, Menu, ipcMain } from 'electron'
+import { app, BrowserWindow, Menu, ipcMain } from 'electron'
 import { COMMANDS } from '../../commands'
 import type { CommandManager } from '../../commands'
 import { isOsx } from '../../config'
@@ -70,6 +70,10 @@ export const userSetting = (): void => {
 }
 
 export const checkUpdates = (browserWindow: BrowserWindow | null): void => {
+  if (app.getName() === 'MarkText LaTeX') {
+    browserWindow?.webContents.send('mt::UPDATE_NOT_AVAILABLE', '本地 LaTeX 版请使用对应的独立构建更新。')
+    return
+  }
   if (!runningUpdate) {
     runningUpdate = true
     win = browserWindow

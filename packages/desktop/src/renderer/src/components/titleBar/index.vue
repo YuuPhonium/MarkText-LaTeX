@@ -18,13 +18,17 @@
         class="title"
         @dblclick.stop="toggleMaxmizeOnMacOS"
       >
-        <span v-if="!filename">MarkText</span>
+        <span v-if="!filename">{{ edition || 'MarkText' }}</span>
         <span v-else>
           <span
             class="save-dot"
             :class="{ show: !isSaved }"
           />
-          <span class="path">
+          <component
+            :is="filePath ? FilePathButton : 'span'"
+            class="path"
+            v-bind="filePath ? { pathname: filePath } : {}"
+          >
             <bdi dir="ltr">
               <span
                 v-for="(path, index) of paths"
@@ -45,8 +49,12 @@
               >
                 {{ filename }}
               </span>
+              <span
+                v-if="edition"
+                class="latex-edition"
+              >LaTeX</span>
             </bdi>
-          </span>
+          </component>
         </span>
       </div>
       <div :class="showCustomTitleBar ? 'left-toolbar title-no-drag' : 'right-toolbar'">
@@ -151,6 +159,7 @@ import { minimizePath, restorePath, maximizePath, closePath } from '../../assets
 import { PATH_SEPARATOR } from '../../config'
 import { isMac as isOsxPlatform } from '@/util'
 import { pathBreadcrumb } from './pathBreadcrumb'
+import FilePathButton from './filePathButton.vue'
 import { buildWindowTitle } from './windowTitle'
 import { useEditorStore } from '@/store/editor'
 import { useI18n } from 'vue-i18n'
@@ -163,6 +172,7 @@ interface ProjectInfo {
   name?: string
 }
 
+const edition = import.meta.env.RENDERER_VITE_APP_NAME
 const props = defineProps<{
   project?: ProjectInfo | null
   filename?: string
@@ -209,6 +219,7 @@ const { titleBarStyle } = storeToRefs(preferencesStore)
 const { showTabBar } = storeToRefs(layoutStore)
 
 const paths = computed(() => pathBreadcrumb(props.pathname ?? '', PATH_SEPARATOR))
+const filePath = computed(() => props.platform === 'win32' ? props.pathname : undefined)
 
 const showCustomTitleBar = computed(() => {
   return titleBarStyle.value === 'custom' && !isOsx
@@ -292,6 +303,14 @@ onBeforeUnmount(() => {
 </script>
 
 <style scoped>
+.latex-edition {
+  color: var(--themeColor);
+  background-color: var(--themeColor10);
+  border-radius: 4px;
+  margin-inline-start: 7px;
+  padding: 1px 5px;
+  font: 600 11px 'Segoe UI', sans-serif;
+}
 .title-bar-editor-bg {
   height: var(--titleBarHeight);
   background: var(--editorBgColor);
