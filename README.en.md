@@ -1,10 +1,10 @@
 # MarkText LaTeX
 
-[简体中文](https://github.com/MengYaNanGit/MarkText-LaTeX#marktext-latex) · [English on the project homepage](https://github.com/MengYaNanGit/MarkText-LaTeX#english)
+[简体中文](https://github.com/YuuPhonium/MarkText-LaTeX#marktext-latex) · [English on the project homepage](https://github.com/YuuPhonium/MarkText-LaTeX#english)
 
 MarkText LaTeX is an independent Windows build of [MarkText 0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0). It keeps your notes in local Markdown files and adds LaTeX command suggestions, Tab navigation through formula arguments, and file shortcuts in the title bar.
 
-**[Download for Windows x64](https://github.com/MengYaNanGit/MarkText-LaTeX/releases/latest)** · [Upstream project](https://github.com/marktext/marktext) · [Upstream README](README.upstream.md) · [MIT license](LICENSE)
+**[Download for Windows x64](https://github.com/YuuPhonium/MarkText-LaTeX/releases/latest)** · [Upstream project](https://github.com/marktext/marktext) · [Upstream README](README.upstream.md) · [MIT license](LICENSE)
 
 ## Try a fraction
 
@@ -64,4 +64,4 @@ The script compiles the main process, preload code, and renderer. It leaves the 
 
 ## Credits
 
-Thanks to Luo Ran and the MarkText contributors. This fork retains the upstream [MIT license](LICENSE). Contributions are welcome through [pull requests](https://github.com/MengYaNanGit/MarkText-LaTeX/pulls).
+Thanks to Luo Ran and the MarkText contributors. This fork retains the upstream [MIT license](LICENSE). Contributions are welcome through [pull requests](https://github.com/YuuPhonium/MarkText-LaTeX/pulls).

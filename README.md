@@ -4,7 +4,7 @@
 
 基于 [MarkText 0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0) 的 Windows 桌面版。保留本地 Markdown 文件和原有编辑方式，增加公式命令补全、参数跳转和标题栏路径操作。
 
-**[下载 Windows x64 版](https://github.com/MengYaNanGit/MarkText-LaTeX/releases/latest)** · [上游项目](https://github.com/marktext/marktext) · [上游文档](README.upstream.md) · [MIT 许可证](LICENSE)
+**[下载 Windows x64 版](https://github.com/YuuPhonium/MarkText-LaTeX/releases/latest)** · [上游项目](https://github.com/marktext/marktext) · [上游文档](README.upstream.md) · [MIT 许可证](LICENSE)
 
 ## 快速开始
 
@@ -61,7 +61,7 @@ pnpm run build:latex:win
 
 ## 致谢
 
-感谢 Luo Ran 和 MarkText 贡献者。此分支遵循上游 [MIT 许可证](LICENSE)。欢迎通过 [Pull Requests](https://github.com/MengYaNanGit/MarkText-LaTeX/pulls) 提交改进。
+感谢 Luo Ran 和 MarkText 贡献者。此分支遵循上游 [MIT 许可证](LICENSE)。欢迎通过 [Pull Requests](https://github.com/YuuPhonium/MarkText-LaTeX/pulls) 提交改进。
 
 ---
 
@@ -71,7 +71,7 @@ pnpm run build:latex:win
 
 MarkText LaTeX is an independent Windows build of [MarkText 0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0). It keeps your notes in local Markdown files and adds LaTeX command suggestions, Tab navigation through formula arguments, and file shortcuts in the title bar.
 
-**[Download for Windows x64](https://github.com/MengYaNanGit/MarkText-LaTeX/releases/latest)** · [Upstream project](https://github.com/marktext/marktext) · [Upstream README](README.upstream.md) · [MIT license](LICENSE)
+**[Download for Windows x64](https://github.com/YuuPhonium/MarkText-LaTeX/releases/latest)** · [Upstream project](https://github.com/marktext/marktext) · [Upstream README](README.upstream.md) · [MIT license](LICENSE)
 
 ### Try a fraction
 
@@ -131,6 +131,6 @@ The script compiles the main process, preload code, and renderer. It leaves the 
 
 ### Credits
 
-Thanks to Luo Ran and the MarkText contributors. This fork retains the upstream [MIT license](LICENSE). Contributions are welcome through [pull requests](https://github.com/MengYaNanGit/MarkText-LaTeX/pulls).
+Thanks to Luo Ran and the MarkText contributors. This fork retains the upstream [MIT license](LICENSE). Contributions are welcome through [pull requests](https://github.com/YuuPhonium/MarkText-LaTeX/pulls).
 
 [↑ Back to English](#english) · [简体中文](#marktext-latex)
