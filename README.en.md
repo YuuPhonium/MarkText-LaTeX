@@ -1,6 +1,6 @@
 # MarkText LaTeX
 
-[简体中文](README.md) · **English**
+[简体中文](https://github.com/MengYaNanGit/MarkText-LaTeX#marktext-latex) · [English on the project homepage](https://github.com/MengYaNanGit/MarkText-LaTeX#english)
 
 MarkText LaTeX is an independent Windows build of [MarkText 0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0). It keeps your notes in local Markdown files and adds LaTeX command suggestions, Tab navigation through formula arguments, and file shortcuts in the title bar.
 
