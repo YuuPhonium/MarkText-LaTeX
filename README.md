@@ -1,5 +1,7 @@
 # MarkText LaTeX
 
+**简体中文** · [English](README.en.md)
+
 基于 [MarkText 0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0) 的 Windows 桌面版。保留本地 Markdown 文件和原有编辑方式，增加公式命令补全、参数跳转和标题栏路径操作。
 
 **[下载 Windows x64 版](https://github.com/MengYaNanGit/MarkText-LaTeX/releases/latest)** · [上游项目](https://github.com/marktext/marktext) · [上游文档](README.upstream.md) · [MIT 许可证](LICENSE)
@@ -48,7 +50,7 @@ Tab 在最后一个参数处会将光标移到命令之后。参数位置只在�
 $env:MARKTEXT_BASE = 'C:\Tools\MarkText'
 pnpm --filter "marktext..." --filter marktext-monorepo --filter muya-e2e install --frozen-lockfile --ignore-scripts
 pnpm run typecheck
-pnpm -C packages/desktop exec vitest run test/unit/specs/latex-completion.spec.ts test/unit/specs/title-bar-file-path.spec.ts
+pnpm -C packages/desktop exec vitest run test/unit/specs/latex-completion.spec.ts test/unit/specs/latex-tab-stops.spec.ts test/unit/specs/title-bar-file-path.spec.ts
 pnpm run build:latex:win
 ```
 
