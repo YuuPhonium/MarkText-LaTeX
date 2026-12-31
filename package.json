@@ -19,6 +19,7 @@
     "dev": "pnpm --filter marktext dev",
     "build": "pnpm --filter marktext build",
     "build:unpack": "pnpm --filter marktext build:unpack",
+    "build:latex:win": "node scripts/package-latex-win.mjs",
     "build:win": "pnpm --filter marktext build:win",
     "build:win:x64": "pnpm --filter marktext build:win:x64",
     "build:win:arm64": "pnpm --filter marktext build:win:arm64",
@@ -53,6 +54,7 @@
   },
   "devDependencies": {
     "@babel/eslint-parser": "^8.0.7",
+    "@electron/asar": "3.4.1",
     "@eslint/js": "^10.0.1",
     "electron": "~45.0.0",
     "eslint": "^10.13.0",

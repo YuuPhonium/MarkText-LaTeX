@@ -1,209 +1,64 @@
-<p align="center"><img src="docs/assets/logo-small.png" alt="MarkText" width="100" height="100"></p>
+# MarkText LaTeX
 
-<h1 align="center">MarkText</h1>
+基于 [MarkText 0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0) 的 Windows 桌面版。保留本地 Markdown 文件和原有编辑方式，增加公式命令补全、参数跳转和标题栏路径操作。
 
-<div align="center">
-  <a href="https://twitter.com/intent/tweet?via=marktextme&url=https://github.com/marktext/marktext/&text=What%20do%20you%20want%20to%20say%20to%20app?&hashtags=happyMarkText">
-    <img src="https://img.shields.io/twitter/url/https/github.com/marktext/marktext.svg?style=for-the-badge" alt="twitter">
-  </a>
-</div>
-<div align="center">
-  <strong>:high_brightness: Next generation markdown editor :crescent_moon:</strong><br>
-  A simple and elegant open-source markdown editor that focused on speed and usability.<br>
-  <sub>Available for Linux, macOS and Windows.</sub>
-</div>
+**[下载 Windows x64 版](https://github.com/MengYaNanGit/MarkText-LaTeX/releases/latest)** · [上游项目](https://github.com/marktext/marktext) · [上游文档](README.upstream.md) · [MIT 许可证](LICENSE)
 
-<br>
+A Windows fork of MarkText with local LaTeX command suggestions, Tab navigation through arguments and one-click file path actions.
 
-<div align="center">
-  <!-- License -->
-  <a href="LICENSE">
-    <img src="https://img.shields.io/github/license/marktext/marktext.svg" alt="LICENSE">
-  </a>
-  <!-- Downloads total -->
-  <a href="https://github.com/marktext/marktext/releases">
-    <img src="https://img.shields.io/github/downloads/marktext/marktext/total.svg" alt="total download">
-  </a>
-  <!-- Downloads latest release -->
-  <a href="https://github.com/marktext/marktext/releases/latest">
-    <img src="https://img.shields.io/github/downloads/marktext/marktext/latest/total.svg" alt="latest download">
-  </a>
-  <!-- sponsors -->
-  <a href="https://opencollective.com/marktext">
-    <img src="https://opencollective.com/marktext/tiers/silver-sponsors/badge.svg?label=SilverSponsors&color=brightgreen" alt="sponsors">
-  </a>
-</div>
+## 快速开始
 
-<div align="center">
-  <h3>
-    <a href="https://marktext.me">
-      Website
-    </a>
-    <span> | </span>
-    <a href="https://github.com/marktext/marktext#features">
-      Features
-    </a>
-    <span> | </span>
-    <a href="https://github.com/marktext/marktext#download-and-installation">
-      Downloads
-    </a>
-    <span> | </span>
-    <a href="https://github.com/marktext/marktext#development">
-      Development
-    </a>
-    <span> | </span>
-    <a href="https://github.com/marktext/marktext#contribution">
-      Contribution
-    </a>
-  </h3>
-</div>
+1. 从 Releases 下载文件名以 `win-x64.zip` 结尾的压缩包，解压整个文件夹。
+2. 运行 `MarkText LaTeX.exe`。可以将它固定到任务栏或创建桌面快捷方式。
+3. 按 `Ctrl + Alt + N` 新建公式块。输入 `\fr`，按 `Tab`，输入 `x+1`，再按 `Tab` 输入 `y`。
 
-<div align="center">
-  <sub>Translations:</sub>
-  <a href="docs/i18n/README-zh_cn.md#readme">
-    <span>:cn:</span>
-  </a>
-  <a href="docs/i18n/README-zh_tw.md#readme">
-    <span>:taiwan:</span>
-  </a>
-  <a href="docs/i18n/README-jp.md#readme">
-    <span>:jp:</span>
-  </a>
-  <a href="docs/i18n/README-fr.md#readme">
-    <span>:fr:</span>
-  </a>
-  <a href="docs/i18n/README-tr.md#readme">
-    <span>:tr:</span>
-  </a>
-  <a href="docs/i18n/README-es.md#readme">
-    <span>:es:</span>
-  </a>
-  <a href="docs/i18n/README-pt.md#readme">
-    <span>:portugal:</span>
-  </a>
-  <a href="docs/i18n/README-kr.md#readme">
-    <span>:kr:</span>
-  </a>
-  <a href="docs/i18n/README-bn.md#readme">
-    <span>:bangladesh:</span>
-  </a>
-</div>
+这时文档中会得到 `\frac{x+1}{y}`。分子里也可以继续输入 `\sq`，用 Tab 插入平方根。
 
-<div align="center">
-  <sub>This Markdown editor that could. Built with ❤︎ by
-    <a href="https://github.com/Jocs">Jocs</a> and
-    <a href="https://github.com/marktext/marktext/graphs/contributors">
-      contributors
-    </a>
-    .
-  </sub>
-</div>
+## 公式编辑
 
-<br />
+普通编辑和源码模式（`Ctrl + E`）共用一份本地词表。首个版本提供 285 个候选项，包含中文说明和 KaTeX 示例。补全过程无需联网，无需额外安装 TeX。
 
-<h2 align="center">Sponsors</h2>
+| 操作 | 按键 |
+| --- | --- |
+| 插入行内公式 | `Ctrl + Shift + M` |
+| 插入独立公式 | `Ctrl + Alt + N` |
+| 在公式里显示候选 | 输入半角 `\` |
+| 浏览候选 | `↑`、`↓` 或滚轮 |
+| 接受候选 | `Tab`、`Enter` 或鼠标单击 |
+| 跳到下一个或上一个参数 | `Tab`、`Shift + Tab` |
+| 关闭提示、退出参数跳转 | `Esc` |
 
-MarkText is an open-source Markdown editor powered by the support of its community. If MarkText improves your workflow, please consider [sponsoring the project](https://github.com/sponsors/marktext). Thank you to all the sponsors ❤️
+Tab 在最后一个参数处会将光标移到命令之后。参数位置只在编辑时记录，保存的文件仍然是普通 Markdown。正文、列表和代码块保留原来的按键行为。
 
-**Special Sponsor**
+## 标题栏
 
-<table>
-<tr>
-<td width="182"><a href="https://serpapi.com/?utm_source=marktext"><img src="docs/assets/sponsors/serpapi.png" width="150"></a></td>
-<td align="left"><a href="https://serpapi.com/?utm_source=marktext">Scrape Google and other search engines from our fast, easy, and complete API.</a></td>
-</tr>
-</table>
+使用 Windows 自定义标题栏时，把鼠标停在已保存文件的路径上可查看完整位置。单击复制完整路径，右键在资源管理器中选中文件。两侧空白区域可以拖动窗口。新笔记需要先保存一次。
 
-<!-- current-sponsors:start -->
+## 版本和数据
 
-**Current Public Sponsors (1)**
+这是独立维护的非官方构建，当前提供未签名的 Windows x64 便携包。程序设置默认保存在 `%APPDATA%\MarkText LaTeX`。可以与原版共存。为避免写入冲突，不要同时用两个窗口修改同一个文件。
 
-[![Current public sponsors](docs/assets/sponsors/current.svg)](https://github.com/sponsors/marktext)
+更新时请先保存笔记、退出程序，再将新版本解压到新目录。不要单独移动可执行文件。增强版从本仓库的 Releases 分发，原版自动更新不适用于此构建。
 
-Only active, public GitHub sponsors are listed here. Thank you to our private sponsors as well.
+## 从源码构建
 
-<!-- current-sponsors:end -->
+在 Windows x64 上准备 Node.js 24 和 pnpm 10.33.4。为复用与 Electron 版本匹配的原生模块，先解压 [上游 0.24.0 Windows x64 ZIP](https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0.zip) 或本项目的 0.24.0 x64 包。将 `MARKTEXT_BASE` 指向包含可执行文件和 `resources` 的目录。
 
-## Screenshot
-
-![](docs/assets/marktext.png?raw=true)
-
-## Features
-
-- Realtime preview (WYSIWYG) and a clean and simple interface to get a distraction-free writing experience.
-- Support [CommonMark Spec](https://spec.commonmark.org), [GitHub Flavored Markdown Spec](https://github.github.com/gfm/) and selective support [Pandoc markdown](https://pandoc.org/MANUAL.html#pandocs-markdown).
-- Markdown extensions such as math expressions (KaTeX), front matter and emojis.
-- Support paragraphs and inline style shortcuts to improve your writing efficiency.
-- Output **HTML** and **PDF** files.
-- Various [themes](https://marktext.me/docs/themes): **Cadmium Light**, **Material Dark** etc.
-- Various editing modes: **Source Code mode**, **Typewriter mode**, **Focus mode**.
-- Paste images directly from clipboard.
-
-## Download and Installation
-
-![platform](https://img.shields.io/static/v1.svg?label=Platform&message=Linux%20x64%2Farm64%20|%20macOS%20x64%2Farm64%20|%20Windows%20x64%2Farm64&style=for-the-badge)
-
-|               ![](https://raw.githubusercontent.com/wiki/ryanoasis/nerd-fonts/screenshots/v1.0.x/mac-pass-sm.png)               |               ![](https://raw.githubusercontent.com/wiki/ryanoasis/nerd-fonts/screenshots/v1.0.x/windows-pass-sm.png)               |              ![](https://raw.githubusercontent.com/wiki/ryanoasis/nerd-fonts/screenshots/v1.0.x/linux-pass-sm.png)              |
-| :-----------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------: |
-| [![Download for macOS](https://img.shields.io/badge/macOS-Download-blue)](https://github.com/marktext/marktext/releases/latest) | [![Download for Windows](https://img.shields.io/badge/Windows-Download-blue)](https://github.com/marktext/marktext/releases/latest) | [![Download for Linux](https://img.shields.io/badge/Linux-Download-blue)](https://github.com/marktext/marktext/releases/latest) |
-
-Want to see new features of the latest version? Please refer to [CHANGELOG](https://marktext.me/docs/changelog).
-
-#### macOS
-
-Requires macOS 13 (Ventura) or later. Universal builds aren't published — pick the matching `arm64` or `x64` installer.
-
-You can either download the latest `marktext-mac-(arm64|x64)-%version%.dmg` from the [release page](https://github.com/marktext/marktext/releases/latest) or install MarkText using [**homebrew cask**](https://github.com/caskroom/homebrew-cask). To use Homebrew-Cask you just need to have [Homebrew](https://brew.sh/) installed.
-
-```bash
-brew install --cask mark-text
+```powershell
+$env:MARKTEXT_BASE = 'C:\Tools\MarkText'
+pnpm --filter "marktext..." --filter marktext-monorepo --filter muya-e2e install --frozen-lockfile --ignore-scripts
+pnpm run typecheck
+pnpm -C packages/desktop exec vitest run test/unit/specs/latex-completion.spec.ts test/unit/specs/title-bar-file-path.spec.ts
+pnpm run build:latex:win
 ```
 
-#### Windows
+脚本会编译主进程、预加载脚本和编辑界面，并在 `dist/latex-*/MarkText LaTeX` 下生成独立程序。只需要分发该文件夹。原生模块和运行时来自指定的基础包，构建过程不会修改它。
 
-Requires Windows 10 or 11. Both x64 and arm64 installers are published — pick the architecture that matches your machine.
+- [命令词表](packages/desktop/src/renderer/src/latex/catalog.ts) 收录命令、显示示例和参数位置。
+- [编辑器适配](packages/desktop/src/renderer/src/latex/editors.ts) 连接 Muya 与 CodeMirror。
+- [标题栏按钮](packages/desktop/src/renderer/src/components/titleBar/filePathButton.vue) 使用已有剪贴板和文件定位接口。
+- [Windows 打包脚本](scripts/package-latex-win.mjs) 生成独立版目录。
 
-Simply download and install MarkText via the setup wizard (`marktext-win-(x64|arm64)-%version%-setup.exe`) and choose whether to install per-user or machine wide. Alternatively, install MarkText using a package manager such as [Chocolatey](https://chocolatey.org/) or [Winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/).
+## 致谢
 
-To use Chocolatey, you need to have [Chocolatey](https://chocolatey.org/install) installed:
-
-```bash
-choco install marktext
-```
-
-To use Winget, you need to have [Winget](https://docs.microsoft.com/en-us/windows/package-manager/winget/#install-winget) installed:
-
-```bash
-winget install marktext
-```
-
-#### Linux
-
-Please follow the [Linux installation instructions](https://marktext.me/docs/installation).
-
-#### Other
-
-All binaries for Linux, macOS and Windows can be downloaded from the [release page](https://github.com/marktext/marktext/releases/latest). If a version is unavailable for your system, then please open an [issue](https://github.com/marktext/marktext/issues).
-
-## Development
-
-If you wish to build MarkText yourself, please check out our [build instructions](https://marktext.me/docs/dev/build).
-
-- [User documentation](https://marktext.me/docs/introduction)
-- [Developer documentation](https://marktext.me/docs/dev/overview)
-
-If you have any questions regarding MarkText, you are welcome to write an issue. When doing so please use the default format found when opening an issue. Of course, if you submit a PR directly, it will be greatly appreciated.
-
-## Contribution
-
-MarkText is in development, please make sure to read the [Contributing Guide](.github/CONTRIBUTING.md) before making a pull request. Want to add some features to MarkText? Refer to our [roadmap](https://github.com/marktext/marktext/projects) and open issues.
-
-## Contributors
-
-Thank you to all the people who have already contributed to MarkText[[contributors](https://github.com/marktext/marktext/graphs/contributors)].
-
-<a href="https://github.com/marktext/marktext/graphs/contributors"><img src="https://opencollective.com/marktext/contributors.svg?width=890" /></a>
-
-## License
-
-[**MIT**](LICENSE).
+感谢 Luo Ran 和 MarkText 贡献者。此分支遵循上游 [MIT 许可证](LICENSE)。欢迎通过 [Pull Requests](https://github.com/MengYaNanGit/MarkText-LaTeX/pulls) 提交改进。
