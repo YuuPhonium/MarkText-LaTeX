@@ -25,9 +25,12 @@ The regular editor and source mode (`Ctrl + E`) share a local catalog. The initi
 | Insert a display equation | `Ctrl + Alt + N` |
 | Show commands inside math | Type `\` |
 | Browse suggestions | `↑`, `↓`, or the mouse wheel |
-| Insert a suggestion | `Tab`, `Enter`, or click |
+| Insert a suggestion outside a table or in source mode | `Tab`, `Enter`, or click |
+| Insert a suggestion in a rich-text table cell | `Enter` or click |
 | Move to the next or previous argument | `Tab` or `Shift + Tab` |
 | Dismiss suggestions and exit argument navigation | `Esc` |
+
+In a table cell, typing `\fr` in inline math and pressing `Tab` keeps the text and moves one cell to the right. Press `Enter` to accept the fraction instead. Then `Tab` and `Shift + Tab` move between arguments. Press `Esc` to return to cell navigation.
 
 Tab moves past the command after the last argument. The editor tracks argument positions in memory and saves ordinary Markdown. Prose, lists, and code blocks keep their usual keyboard behavior.
 

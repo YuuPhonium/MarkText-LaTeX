@@ -16,6 +16,7 @@ let sequence = 0
 export class Menu {
   private readonly panel = element('div', 'mt-tex-popup')
   private readonly list = element('div', 'mt-tex-list')
+  private readonly insertKey = element('kbd', '')
   private readonly status = element('span', 'mt-tex-status')
   private rows: Command[] = []
   private index = 0
@@ -31,10 +32,12 @@ export class Menu {
     this.list.setAttribute('role', 'listbox')
     this.list.setAttribute('aria-label', 'LaTeX 命令')
     const keys = element('div', 'mt-tex-keys')
-    for (const [key, action] of [['↑↓', '选择'], ['Tab', '补全'], ['Esc', '关闭']]) {
-      keys.append(element('kbd', '', key), element('span', '', action))
-    }
-    keys.append(this.status)
+    keys.append(
+      element('kbd', '', '↑↓'), element('span', '', '选择'),
+      this.insertKey, element('span', '', '补全'),
+      element('kbd', '', 'Esc'), element('span', '', '关闭'),
+      this.status
+    )
     this.panel.append(this.list, keys)
     document.body.append(this.panel)
     this.panel.addEventListener('mousedown', event => {
@@ -58,7 +61,7 @@ export class Menu {
     return !this.panel.hidden
   }
 
-  show(query: string, rect: Anchor) {
+  show(query: string, rect: Anchor, insertKey: 'Tab' | 'Enter') {
     const available = Math.max(window.innerHeight - rect.bottom, rect.top)
     const capacity = Math.min(6, Math.max(1, Math.floor((available - 60) / 36)))
     if (query !== this.query || capacity !== this.capacity) {
@@ -72,6 +75,7 @@ export class Menu {
       this.index = this.first = 0
       this.render()
     }
+    this.insertKey.textContent = insertKey
     this.panel.hidden = false
     const { offsetWidth: w, offsetHeight: h } = this.panel
     const below = window.innerHeight - rect.bottom

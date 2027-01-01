@@ -24,9 +24,12 @@
 | 插入独立公式 | `Ctrl + Alt + N` |
 | 在公式里显示候选 | 输入半角 `\` |
 | 浏览候选 | `↑`、`↓` 或滚轮 |
-| 接受候选 | `Tab`、`Enter` 或鼠标单击 |
+| 接受候选（普通公式和源码模式） | `Tab`、`Enter` 或鼠标单击 |
+| 接受候选（普通编辑器的表格内） | `Enter` 或鼠标单击 |
 | 跳到下一个或上一个参数 | `Tab`、`Shift + Tab` |
 | 关闭提示、退出参数跳转 | `Esc` |
+
+在表格的行内公式中输入 `\fr` 后，直接按 `Tab` 会保留输入并跳到右格。按 `Enter` 接受分数模板后，`Tab` 和 `Shift + Tab` 在参数间移动。按 `Esc` 可以随时恢复单元格导航。
 
 Tab 在最后一个参数处会将光标移到命令之后。参数位置只在编辑时记录，保存的文件仍然是普通 Markdown。正文、列表和代码块保留原来的按键行为。
 
@@ -92,9 +95,12 @@ The regular editor and source mode (`Ctrl + E`) share a local catalog. The initi
 | Insert a display equation | `Ctrl + Alt + N` |
 | Show commands inside math | Type `\` |
 | Browse suggestions | `↑`, `↓`, or the mouse wheel |
-| Insert a suggestion | `Tab`, `Enter`, or click |
+| Insert a suggestion outside a table or in source mode | `Tab`, `Enter`, or click |
+| Insert a suggestion in a rich-text table cell | `Enter` or click |
 | Move to the next or previous argument | `Tab` or `Shift + Tab` |
 | Dismiss suggestions and exit argument navigation | `Esc` |
+
+In a table cell, typing `\fr` in inline math and pressing `Tab` keeps the text and moves one cell to the right. Press `Enter` to accept the fraction instead. Then `Tab` and `Shift + Tab` move between arguments. Press `Esc` to return to cell navigation.
 
 Tab moves past the command after the last argument. The editor tracks argument positions in memory and saves ordinary Markdown. Prose, lists, and code blocks keep their usual keyboard behavior.
 
